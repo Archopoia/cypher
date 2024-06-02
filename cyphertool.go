@@ -2,7 +2,7 @@ package main
 
 import (
 	"bufio"       // Imports the bufio package to read input from the user
-	"fmt"         // Imports the fmt package for formatted I/O
+	"fmt"
 	"os"          // Imports the os package to access the operating system functionality
 	"strings"     // Imports the strings package for string manipulation
 )
