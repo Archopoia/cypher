@@ -14,40 +14,37 @@ The Cypher Tool provides three different methods for encrypting and decrypting m
 ### Examples
 
 #### Encrypting a message using ROT13
-Select operation (1/2):
+A) Select operation (1/2):
+-Encrypt.
+-Decrypt.
+-Enter choice: -> 1
 
-Encrypt.
-Decrypt.
-Enter choice: -> 1
+B) Select cypher (1/2/3):
+-ROT13.
+-Reverse.
+-Inverse.
+-Enter choice: ->1
 
-Select cypher (1/2/3):
+C) Enter the message: -> Hello World
 
-ROT13.
-Reverse.
-Inverse.
-Enter choice: ->1
-
-Enter the message: Hello World
-
-Encrypted message using ROT13: Uryyb Jbeyq
+D) Encrypted message using ROT13: Uryyb Jbeyq
 
 #### Decrypting a message using Reverse
-Select operation (1/2):
+A) Select operation (1/2):
+-Encrypt.
+-Decrypt.
+-Enter choice: -> 2
 
-Encrypt.
-Decrypt.
-Enter choice: -> 2
+B) Select cypher (1/2/3):
 
-Select cypher (1/2/3):
+-ROT13.
+-Reverse.
+-Inverse.
+-Enter choice: -> 2
 
-ROT13.
-Reverse.
-Inverse.
-Enter choice: -> 2
+C) Enter the message: -> Svool Dliow
 
-Enter the message: Svool Dliow
-
-Decrypted message using Reverse: Hello World
+D) Decrypted message using Reverse: Hello World
 
 ## Explanation of the cyphers used
 ### ROT13
