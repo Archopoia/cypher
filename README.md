@@ -18,14 +18,17 @@ Select operation (1/2):
 
 Encrypt.
 Decrypt.
-Enter choice: 1
+Enter choice: -> 1
+
 Select cypher (1/2/3):
 
 ROT13.
 Reverse.
 Inverse.
-Enter choice: 1
+Enter choice: ->1
+
 Enter the message: Hello World
+
 Encrypted message using ROT13: Uryyb Jbeyq
 
 #### Decrypting a message using Reverse
@@ -33,14 +36,17 @@ Select operation (1/2):
 
 Encrypt.
 Decrypt.
-Enter choice: 2
+Enter choice: -> 2
+
 Select cypher (1/2/3):
 
 ROT13.
 Reverse.
 Inverse.
-Enter choice: 2
+Enter choice: -> 2
+
 Enter the message: Svool Dliow
+
 Decrypted message using Reverse: Hello World
 
 ## Explanation of the cyphers used
